@@ -26,8 +26,8 @@ public class TrainingDirectoryController : ControllerBase
     /// <response code="200">Returns Trainee with matching Id.</response>
     /// <response code="401">If the user is not authenticated.</response>
     /// <response code="403">If the user does not have the Admin or Trainee role.</response>
-    [HttpGet("{id:int}")]
-    public async Task<IResult> GetById(int id)
+    [HttpGet("{id}")]
+    public async Task<IResult> GetById(string id)
     {
         HttpResponseMessage httpResponseMessage = await _iTraineeService.GetById(id);
         _logger.LogInformation("Data fetched");

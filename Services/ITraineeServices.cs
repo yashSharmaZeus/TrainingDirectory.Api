@@ -4,6 +4,6 @@ namespace TrainingDirectory.Api.Services;
 
 public interface ITraineeService
 {
-    Task<HttpResponseMessage> GetById(int id);
+    Task<HttpResponseMessage> GetById(string id);
     
 }
