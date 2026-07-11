@@ -5,8 +5,8 @@
       "Microsoft.AspNetCore": "Warning"
     }
   },
-  "ApiSettings":{
-    "TraineeManagementBaseUrl": "https://TraineeManagement.Api:7221",
+  "ApiSettings": {
+    "TraineeManagementBaseUrl": "https://YOUR_API_BASE_URL",
     "Timeout": 10
   },
   "AllowedHosts": "*"
